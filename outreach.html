@@ -598,6 +598,14 @@
 <div data-static-fallback="projects">
 <h2>Outreach, workshops &amp; events</h2>
 <article>
+<h3>I segreti delle stelle (Secrets of the Stars)</h3>
+<p>La Notte Incantata, San Giovanni Rotondo | Italy · Oct 2026</p>
+<p>In-person astronomy micro-lessons for children and teenagers, part of a town-wide learning trail</p>
+<p>As an alternative way to celebrate Halloween, the Municipality of San Giovanni Rotondo invited the whole town to spend the night learning. For one evening, local shops became small classrooms along a learning trail, each led by a volunteer with a subject to share. Children and teenagers moved from door to door collecting lessons instead of sweets, and those who completed the trail received a diploma.</p>
+<p>My classroom was dedicated to the secrets of the stars: short, lively sessions full of curious facts about the night sky, the planets and the missions that have taken humans beyond Earth. Space exploration is one of the most powerful ways to teach science, because it brings physics, engineering, biology and teamwork together in a single story and gives young people a reason to ask &quot;how?&quot; and &quot;what if?&quot;. Bringing that story into the shops of my own town meant showing that science doesn’t stay inside a classroom: it can start anywhere, even on Halloween night, with a question about the stars.</p>
+<dl><dt>Invited by</dt><dd>Municipality of San Giovanni Rotondo · &quot;La Notte Incantata&quot;</dd><dt>When</dt><dd>October 31, 2026</dd><dt>Where</dt><dd>San Giovanni Rotondo | Italy</dd></dl>
+</article>
+<article>
 <h3>Start-up e una nuova visione (Start-ups and a New Vision)</h3>
 <p>Donne fra le Stelle, Padua | Italy · Oct 2026</p>
 <p>A panel on the new generation of women leading Italy’s space start-ups, alongside speakers from Adaptronics, ORiS and Volta Structural Energy. I told the story of Raysilience, a young company building resilient navigation for drones: the hurdles of growing a deep-tech start-up in Italy, what already works in the Italian ecosystem, and how collaboration among young professionals can create new opportunities at home and earn recognition abroad.</p>
@@ -684,7 +692,7 @@
 <!-- STATIC-PROJECTS:END -->
       <sc-for list="{{ projects }}" as="p" hint-placeholder-count="4">
         <div id="{{ p.anchor }}" onClick="{{ p.open }}" role="button" tabIndex="0" style="display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) 90px 30px;gap:clamp(14px,calc(3vw / var(--vz, 1)),44px);padding:22px clamp(6px,calc(1vw / var(--vz, 1)),14px);border-top:1px solid rgba(255,255,255,.08);align-items:center;cursor:pointer;background:{{ p.bg }};box-shadow:{{ p.glow }};transition:background .6s,box-shadow .6s;" style-hover="background:rgba(255,255,255,.035);">
-          <span style="display:flex;flex-direction:column;gap:5px;min-width:0;"><span style="font-size:16px;color:#EDEDEF;white-space:pre-line;">{{ p.name }}</span><sc-if value="{{ p.nameEn }}" hint-placeholder-val="{{ true }}"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-size:14px;line-height:1.3;color:#C6A06B;">{{ p.nameEn }}</span></sc-if></span>
+          <span style="display:flex;flex-direction:column;gap:5px;min-width:0;"><span style="font-size:16px;color:#EDEDEF;white-space:pre-line;">{{ p.name }}</span><sc-if value="{{ p.nameEn }}" hint-placeholder-val="{{ true }}"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-size:14px;line-height:1.3;color:#C6A06B;">{{ p.nameEn }}</span></sc-if><sc-if value="{{ p.subtitle }}" hint-placeholder-val="{{ false }}"><span style="font-size:12px;line-height:1.5;color:#8A8A92;font-weight:300;">{{ p.subtitle }}</span></sc-if></span>
           <span style="font-size:12px;color:#9A9AA2;font-weight:300;white-space:pre-line;">{{ p.host }}</span>
           <span style="font-size:12px;color:#9A9AA2;font-weight:300;white-space:nowrap;">{{ p.year }}</span>
           <span style="font-size:15px;color:#C6A06B;text-align:right;">&#8594;</span>
@@ -712,7 +720,7 @@
         <div style="display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,calc(2.4vw / var(--vz, 1)),32px);align-items:start;">
           <div style="min-width:0;display:flex;flex-direction:column;">
             <h3 style="font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(21px,calc(2.2vw / var(--vz, 1)),28px);line-height:1.16;color:#F4F4F6;margin:0 0 14px;padding-right:34px;">{{ psel.modalTitle }}</h3>
-            <p style="font-size:14px;line-height:1.7;color:#B4B4BA;font-weight:300;margin:0 0 22px;">{{ psel.desc }}</p>
+            <p style="font-size:14px;line-height:1.7;color:#B4B4BA;font-weight:300;margin:0 0 22px;white-space:pre-line;">{{ psel.desc }}</p>
             <sc-if value="{{ psel.href }}" hint-placeholder-val="{{ true }}">
             <a href="{{ psel.href }}" target="_blank" rel="noopener" style="align-self:flex-start;margin-top:auto;display:inline-flex;align-items:center;gap:10px;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:#EDEDEF;border:1px solid rgba(198,160,107,.45);border-radius:999px;padding:11px 20px;white-space:nowrap;transition:border-color .3s,color .3s,gap .3s;" style-hover="border-color:#C6A06B;color:#FFFFFF;gap:16px;">{{ psel.linkLabel }} <span>&#8599;</span></a>
             </sc-if>
@@ -962,6 +970,12 @@ const ART = [
 ];
 
 const PROJECTS = [
+  { key: 'i-segreti-delle-stelle', name: 'I segreti delle stelle', nameEn: 'Secrets of the Stars', host: 'La Notte Incantata, San Giovanni Rotondo | Italy', year: 'Oct 2026',
+    subtitle: 'In-person astronomy micro-lessons for children and teenagers, part of a town-wide learning trail',
+    modalTitle: 'I segreti delle stelle (Secrets of the Stars)',
+    desc: 'As an alternative way to celebrate Halloween, the Municipality of San Giovanni Rotondo invited the whole town to spend the night learning. For one evening, local shops became small classrooms along a learning trail, each led by a volunteer with a subject to share. Children and teenagers moved from door to door collecting lessons instead of sweets, and those who completed the trail received a diploma.\n\nMy classroom was dedicated to the secrets of the stars: short, lively sessions full of curious facts about the night sky, the planets and the missions that have taken humans beyond Earth. Space exploration is one of the most powerful ways to teach science, because it brings physics, engineering, biology and teamwork together in a single story and gives young people a reason to ask "how?" and "what if?". Bringing that story into the shops of my own town meant showing that science doesn\u2019t stay inside a classroom: it can start anywhere, even on Halloween night, with a question about the stars.',
+    specs: [{ k: 'Invited by', v: 'Municipality of San Giovanni Rotondo \u00B7 "La Notte Incantata"' }, { k: 'When', v: 'October 31, 2026' }, { k: 'Where', v: 'San Giovanni Rotondo | Italy' }],
+    images: ['uploads/La-Notte-Incantata-2026-1.webp', 'uploads/La-Notte-Incantata-2026-2.webp', 'uploads/La-Notte-Incantata-2026-3.webp', 'uploads/La-Notte-Incantata-2026-4.webp', 'uploads/La-Notte-Incantata-2026-5.webp', 'uploads/La-Notte-Incantata-2026-6.webp', 'uploads/La-Notte-Incantata-2026-7.jpg'] },
   { key: 'start-up-e-una-nuova-visione', name: 'Start-up e una nuova visione', nameEn: 'Start-ups and a New Vision', host: 'Donne fra le Stelle, Padua | Italy', year: 'Oct 2026',
     modalTitle: 'Start-up e una nuova visione (Start-ups and a New Vision)',
     desc: 'A panel on the new generation of women leading Italy\u2019s space start-ups, alongside speakers from Adaptronics, ORiS and Volta Structural Energy. I told the story of Raysilience, a young company building resilient navigation for drones: the hurdles of growing a deep-tech start-up in Italy, what already works in the Italian ecosystem, and how collaboration among young professionals can create new opportunities at home and earn recognition abroad.',
