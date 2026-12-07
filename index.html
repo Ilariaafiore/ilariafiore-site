@@ -447,82 +447,6 @@
     </div>
   </section>
 
-  <!-- ============ JOURNAL / INSIGHTS ============ -->
-  <section id="journal" style="padding:clamp(20px,calc(2.5vh / var(--vz, 1)),36px) clamp(16px,calc(3vw / var(--vz, 1)),40px) clamp(36px,calc(5vh / var(--vz, 1)),56px);background:rgba(11,11,14,.72);border-top:1px solid rgba(255,255,255,.06);">
-    <div style="max-width:1448px;margin:0 auto;">
-      <div data-reveal style="opacity:0;transform:translateY(24px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1);display:flex;align-items:baseline;justify-content:space-between;gap:24px;padding-bottom:22px;margin-bottom:44px;border-bottom:1px solid rgba(255,255,255,.12);">
-        <span style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#E6E6EA;font-weight:500;">Field notes &amp; deep dives</span>
-        <a href="#socials" onClick="{{ goSocials }}" style="display:inline-flex;align-items:center;gap:10px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#7C7C84;white-space:nowrap;transition:gap .3s,color .3s;" style-hover="gap:16px;color:#F2F2F4;">View all content <span style="font-size:13px;">&#8594;</span></a>
-      </div>
-      <div style="position:relative;width:1444px;max-width:100%;margin:0 auto;">
-      <div id="journal-scroll" style="display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;padding-top:36px;margin-top:-36px;padding-bottom:48px;margin-bottom:-30px;margin-left:-24px;margin-right:-24px;padding-left:24px;padding-right:24px;scrollbar-width:none;">
-        <a href="#" data-reveal style="opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .45s;flex:0 0 clamp(280px,calc(80vw / var(--vz, 1)),340px);scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid rgba(198,160,107,.4);border-radius:12px;overflow:hidden;background:#0F0F13;" style-hover="border-color:#C6A06B;box-shadow:0 0 22px rgba(198,160,107,.18), 0 12px 34px -10px rgba(198,160,107,.24);">
-          <div style="aspect-ratio:16/11;overflow:hidden;">
-            <image-slot id="journal-1" style="width:100%;height:100%;" shape="rect" placeholder="Editorial visual"></image-slot>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:14px;padding:20px 22px 26px;">
-            <div style="display:flex;align-items:center;gap:12px;font-size:9.4px;letter-spacing:.14em;text-transform:uppercase;color:#7C7C84;">
-              <span>Jun 2026</span><span style="width:3px;height:3px;border-radius:50%;background:#C6A06B;"></span><span style="color:#C6A06B;">Field Notes</span>
-            </div>
-            <h3 style="font-size:17.8px;font-weight:500;color:#ECECEE;margin:0;letter-spacing:-.01em;line-height:1.3;">What building in space taught me about building teams</h3>
-            <p style="font-size:14px;line-height:1.65;color:#8E8E96;margin:0;font-weight:300;">Lessons on trust, ambiguity and shared vision from the edge of the deep-tech frontier.</p>
-          </div>
-        </a>
-        <a href="#" data-reveal style="opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1) .1s,transform 1s cubic-bezier(.2,.7,.2,1) .1s,border-color .3s,box-shadow .45s;flex:0 0 clamp(280px,calc(80vw / var(--vz, 1)),340px);scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid rgba(198,160,107,.4);border-radius:12px;overflow:hidden;background:#0F0F13;" style-hover="border-color:#C6A06B;box-shadow:0 0 22px rgba(198,160,107,.18), 0 12px 34px -10px rgba(198,160,107,.24);">
-          <div style="aspect-ratio:16/11;overflow:hidden;">
-            <image-slot id="journal-2" style="width:100%;height:100%;" shape="rect" placeholder="Editorial visual"></image-slot>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:14px;padding:20px 22px 26px;">
-            <div style="display:flex;align-items:center;gap:12px;font-size:9.4px;letter-spacing:.14em;text-transform:uppercase;color:#7C7C84;">
-              <span>May 2026</span><span style="width:3px;height:3px;border-radius:50%;background:#C6A06B;"></span><span style="color:#C6A06B;">Deep Dives</span>
-            </div>
-            <h3 style="font-size:17.8px;font-weight:500;color:#ECECEE;margin:0;letter-spacing:-.01em;line-height:1.3;">Turning complexity into clarity</h3>
-            <p style="font-size:14px;line-height:1.65;color:#8E8E96;margin:0;font-weight:300;">A working method for translating dense technical ideas into narratives people actually remember.</p>
-          </div>
-        </a>
-        <a href="#" data-reveal style="opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1) .2s,transform 1s cubic-bezier(.2,.7,.2,1) .2s,border-color .3s,box-shadow .45s;flex:0 0 clamp(280px,calc(80vw / var(--vz, 1)),340px);scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid rgba(198,160,107,.4);border-radius:12px;overflow:hidden;background:#0F0F13;" style-hover="border-color:#C6A06B;box-shadow:0 0 22px rgba(198,160,107,.18), 0 12px 34px -10px rgba(198,160,107,.24);">
-          <div style="aspect-ratio:16/11;overflow:hidden;">
-            <image-slot id="journal-3" style="width:100%;height:100%;" shape="rect" placeholder="Editorial visual"></image-slot>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:14px;padding:20px 22px 26px;">
-            <div style="display:flex;align-items:center;gap:12px;font-size:9.4px;letter-spacing:.14em;text-transform:uppercase;color:#7C7C84;">
-              <span>Apr 2026</span><span style="width:3px;height:3px;border-radius:50%;background:#C6A06B;"></span><span style="color:#C6A06B;">Conversations</span>
-            </div>
-            <h3 style="font-size:17.8px;font-weight:500;color:#ECECEE;margin:0;letter-spacing:-.01em;line-height:1.3;">On partnerships that actually matter</h3>
-            <p style="font-size:14px;line-height:1.65;color:#8E8E96;margin:0;font-weight:300;">Why the strongest ecosystems are built on relationships, not transactions.</p>
-          </div>
-        </a>
-        <a href="#" data-reveal style="opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1) .3s,transform 1s cubic-bezier(.2,.7,.2,1) .3s,border-color .3s,box-shadow .45s;flex:0 0 clamp(280px,calc(80vw / var(--vz, 1)),340px);scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid rgba(198,160,107,.4);border-radius:12px;overflow:hidden;background:#0F0F13;" style-hover="border-color:#C6A06B;box-shadow:0 0 22px rgba(198,160,107,.18), 0 12px 34px -10px rgba(198,160,107,.24);">
-          <div style="aspect-ratio:16/11;overflow:hidden;">
-            <image-slot id="journal-4" style="width:100%;height:100%;" shape="rect" placeholder="Editorial visual"></image-slot>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:14px;padding:20px 22px 26px;">
-            <div style="display:flex;align-items:center;gap:12px;font-size:9.4px;letter-spacing:.14em;text-transform:uppercase;color:#7C7C84;">
-              <span>Mar 2026</span><span style="width:3px;height:3px;border-radius:50%;background:#C6A06B;"></span><span style="color:#C6A06B;">Deep Dives</span>
-            </div>
-            <h3 style="font-size:17.8px;font-weight:500;color:#ECECEE;margin:0;letter-spacing:-.01em;line-height:1.3;">What mission design teaches about planning under uncertainty</h3>
-            <p style="font-size:14px;line-height:1.65;color:#8E8E96;margin:0;font-weight:300;">Borrowing the discipline of space missions to navigate ambiguous, high-stakes projects.</p>
-          </div>
-        </a>
-        <a href="#" data-reveal style="opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1) .4s,transform 1s cubic-bezier(.2,.7,.2,1) .4s,border-color .3s,box-shadow .45s;flex:0 0 clamp(280px,calc(80vw / var(--vz, 1)),340px);scroll-snap-align:start;display:flex;flex-direction:column;border:1px solid rgba(198,160,107,.4);border-radius:12px;overflow:hidden;background:#0F0F13;" style-hover="border-color:#C6A06B;box-shadow:0 0 22px rgba(198,160,107,.18), 0 12px 34px -10px rgba(198,160,107,.24);">
-          <div style="aspect-ratio:16/11;overflow:hidden;">
-            <image-slot id="journal-5" style="width:100%;height:100%;" shape="rect" placeholder="Editorial visual"></image-slot>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:14px;padding:20px 22px 26px;">
-            <div style="display:flex;align-items:center;gap:12px;font-size:9.4px;letter-spacing:.14em;text-transform:uppercase;color:#7C7C84;">
-              <span>Feb 2026</span><span style="width:3px;height:3px;border-radius:50%;background:#C6A06B;"></span><span style="color:#C6A06B;">Conversations</span>
-            </div>
-            <h3 style="font-size:17.8px;font-weight:500;color:#ECECEE;margin:0;letter-spacing:-.01em;line-height:1.3;">Why space needs more storytellers</h3>
-            <p style="font-size:14px;line-height:1.65;color:#8E8E96;margin:0;font-weight:300;">Opening the cosmos to everyone starts with the words we choose to describe it.</p>
-          </div>
-        </a>
-      </div>
-      <button onClick="{{ journalPrev }}" aria-label="Scorri a sinistra" style="position:absolute;left:max(calc(8px - (calc(100vw / var(--vz, 1)) - 100%) / 2), -56px);top:50%;transform:translateY(-50%);z-index:5;width:38px;height:38px;border-radius:50%;border:1px solid rgba(198,160,107,.4);background:rgba(8,8,10,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#EDEDEF;display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1;padding:0;transition:border-color .3s,color .3s;" style-hover="border-color:#C6A06B;color:#C6A06B;">&#8592;</button>
-      <button onClick="{{ journalNext }}" aria-label="Scorri a destra" style="position:absolute;right:max(calc(8px - (calc(100vw / var(--vz, 1)) - 100%) / 2), -56px);top:50%;transform:translateY(-50%);z-index:5;width:38px;height:38px;border-radius:50%;border:1px solid rgba(198,160,107,.4);background:rgba(8,8,10,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#EDEDEF;display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1;padding:0;transition:border-color .3s,color .3s;" style-hover="border-color:#C6A06B;color:#C6A06B;">&#8594;</button>
-      </div>
-    </div>
-  </section>
-
   <!-- ============ COLLABORATION / CONTACT ============ -->
   <section id="contact" style="position:relative;overflow:hidden;padding:clamp(64px,calc(9vh / var(--vz, 1)),110px) clamp(16px,calc(3vw / var(--vz, 1)),40px);background:rgba(8,8,10,.6);text-align:center;">
     <div data-reveal style="opacity:0;transform:translateY(28px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1);max-width:1060px;margin:0 auto;">
@@ -694,24 +618,10 @@ class Component extends DCLogic {
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
-  scrollJournal(dir) {
-    const el = document.getElementById('journal-scroll');
-    if (!el) return;
-    el.scrollBy({ left: dir * 368, behavior: 'smooth' });
-  }
 
-  goSocials = (e) => {
-    e.preventDefault();
-    const el = document.getElementById('socials');
-    if (el) window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - window.innerHeight * 0.55), behavior: 'smooth' });
-    clearTimeout(this._sg);
-    setTimeout(() => this.setState({ socialHL: true }), 450);
-    this._sg = setTimeout(() => this.setState({ socialHL: false }), 3400);
-  };
 
   renderVals() {
     return {
-      goSocials: this.goSocials,
       socialBorder: this.state.socialHL ? '#C6A06B' : 'rgba(198,160,107,.4)',
       socialGlow: this.state.socialHL ? '0 0 0 1px rgba(198,160,107,.5), 0 0 26px rgba(198,160,107,.55), 0 0 60px rgba(198,160,107,.25)' : 'none',
       liquidColors: this.props.liquidPalette ?? ['#0d0040', '#C6A06B', '#ddd6cb'],
@@ -729,8 +639,6 @@ class Component extends DCLogic {
         }
       },
       closeComingSoon: (e) => { if (e) e.stopPropagation(); this.setState({ comingSoon: false }); },
-      journalPrev: () => this.scrollJournal(-1),
-      journalNext: () => this.scrollJournal(1),
     };
   }
 }
