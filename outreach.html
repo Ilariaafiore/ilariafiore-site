@@ -605,6 +605,12 @@
 <p><a href="https://m.twitch.tv/tedxapricena">Watch on Twitch</a></p>
 </article>
 <article>
+<h3>La divulgazione scientifica come porta di accesso alle opportunità (Science Communication as a Gateway to Opportunity)</h3>
+<p>IDE – Industry Digital Evolution, Brindisi | Italy · Sep 2026</p>
+<p>A talk in the Scientific Dissemination session of IDE – Industry Digital Evolution, on science communication as a gateway to opportunity. Sharing science does more than raise awareness and spread knowledge of the big themes: it also makes the opportunities of a sector like space visible and reachable, especially for young people and for anyone curious to get involved.</p>
+<dl><dt>Invited by</dt><dd>IDE – Industry Digital Evolution, Brindisi | Italy</dd><dt>When</dt><dd>September 2026</dd><dt>Format</dt><dd>In-person talk Scientific Dissemination session</dd></dl>
+</article>
+<article>
 <h3>Alla scoperta dello Spazio (Discovering Space)</h3>
 <p>I.C. Pascoli F. Melchionda, San Giovanni Rotondo | Italy · May 2026</p>
 <p>An interactive STEAM-focused lecture with primary school students, guiding them on a journey to discover the wonders of the universe. The session introduced foundational space concepts about the solar system, the space exploration and Artemis II mission.</p>
@@ -719,7 +725,7 @@
             <sc-if value="{{ hasGallery }}" hint-placeholder-val="{{ false }}">
               <div style="display:flex;flex-direction:column;gap:7px;">
                 <div onClick="{{ galleryLead.open }}" style="position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.09);cursor:zoom-in;background:#08080A;transition:border-color .3s;" style-hover="border-color:rgba(198,160,107,.45);">
-                  <div role="img" aria-label="{{ psel.modalTitle }}" style="width:100%;aspect-ratio:4/3;background-image:url({{ galleryLead.src }});background-size:cover;background-position:center;"></div>
+                  <div role="img" aria-label="{{ psel.modalTitle }}" style="width:100%;aspect-ratio:4/3;background-image:url({{ galleryLead.src }});background-size:cover;background-position:{{ galleryLead.pos }};"></div>
                   <span style="position:absolute;bottom:9px;right:9px;display:inline-flex;align-items:center;gap:6px;font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:#EDEDEF;background:rgba(8,8,10,.72);backdrop-filter:blur(8px);border:1px solid rgba(198,160,107,.35);border-radius:999px;padding:6px 11px;">
                     <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#C6A06B" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4.2-4.2M11 8v6M8 11h6"></path></svg>
                     Expand
@@ -956,6 +962,11 @@ const PROJECTS = [
     specs: [{ k: 'Theme', v: 'How what we see and the spaces we inhabit change' }, { k: 'Invited by', v: 'TEDxApricena · “Oltre la Pietra” (“Beyond the Stone”) edition' }, { k: 'When', v: 'October 3, 2026' }, { k: 'Where', v: 'Casa Matteo Salvatore, Apricena | Italy' }],
     images: ['uploads/TEDxApricena-1.jpg', 'uploads/TEDxApricena-2.jpg', 'uploads/TEDxApricena-3.jpg'],
     href: 'https://m.twitch.tv/tedxapricena', linkLabel: 'Watch on Twitch' },
+  { key: 'ide-industry-digital-evolution-2026', name: 'La divulgazione scientifica come porta di accesso alle opportunit\u00E0', nameEn: 'Science Communication as a Gateway to Opportunity', host: 'IDE \u2013 Industry Digital Evolution,\nBrindisi | Italy', year: 'Sep 2026',
+    modalTitle: 'La divulgazione scientifica come porta di accesso alle opportunit\u00E0',
+    desc: 'A talk in the Scientific Dissemination session of IDE \u2013 Industry Digital Evolution, on science communication as a gateway to opportunity. Sharing science does more than raise awareness and spread knowledge of the big themes: it also makes the opportunities of a sector like space visible and reachable, especially for young people and for anyone curious to get involved.',
+    specs: [{ k: 'Invited by', v: 'IDE \u2013 Industry Digital Evolution, Brindisi | Italy' }, { k: 'When', v: 'September 2026' }, { k: 'Format', v: 'In-person talk\nScientific Dissemination session' }],
+    images: ['uploads/IDE-2026-1.jpg', 'uploads/IDE-2026-2.jpg'], leadPos: '50% 12%' },
   { key: 'discovering-space', name: 'Alla scoperta dello Spazio', nameEn: 'Discovering Space', host: 'I.C. Pascoli F. Melchionda,\nSan Giovanni Rotondo | Italy', year: 'May 2026',
     modalTitle: 'Discover Space',
     desc: 'An interactive STEAM-focused lecture with primary school students, guiding them on a journey to discover the wonders of the universe. The session introduced foundational space concepts about the solar system, the space exploration and Artemis II mission.',
@@ -1133,7 +1144,7 @@ class Component extends DCLogic {
       })(),
       closeProject: () => this.setState({ project: null }),
       hasGallery: gal.length > 0,
-      galleryLead: gal.length ? { src: gal[0], open: () => this.setState({ zoom: 0 }) } : { src: '', open: () => {} },
+      galleryLead: gal.length ? { src: gal[0], pos: pcur.leadPos || 'center', open: () => this.setState({ zoom: 0 }) } : { src: '', pos: 'center', open: () => {} },
       galleryRest: gal.slice(1, 5).map((src, i) => ({ src, more: i === 3 && gal.length > 5, open: () => this.setState({ zoom: i + 1 }) })),
       zoomOpen: this.state.zoom != null,
       zoomSrc: this.state.zoom == null ? '' : gal[this.state.zoom],
