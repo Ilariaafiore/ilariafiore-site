@@ -91,7 +91,6 @@ function projectsHtml(projects) {
       `<article>`,
       `<h3>${title}</h3>`,
       `<p>${br(p.host)} · ${esc(p.year)}</p>`,
-      p.subtitle ? `<p>${esc(p.subtitle)}</p>` : '',
       String(p.desc ?? '').split(/\n\s*\n/).map((para) => `<p>${esc(para)}</p>`).join('\n'),
       specs ? `<dl>${specs}</dl>` : '',
       p.href ? `<p><a href="${esc(p.href)}">${esc(p.linkLabel || 'More')}</a></p>` : '',
